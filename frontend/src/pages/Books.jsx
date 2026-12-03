@@ -7,7 +7,6 @@ import Button from "../components/Button";
 import Input from "../components/Input";
 import Modal from "../components/Modal";
 import Loading from "../components/Loading";
-import Badge from "../components/Badge";
 import {
   getAllBooks,
   searchBooks,
