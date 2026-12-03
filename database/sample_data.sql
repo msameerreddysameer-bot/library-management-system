@@ -50,11 +50,11 @@ VALUES
 -- Insert Members
 INSERT INTO Members (first_name, last_name, email, phone, address, membership_type, join_date, expiry_date, status)
 VALUES
-('Ruwan', 'Silva', 'ruwan.silva@gmail.com', '0771234567', 'No. 23, Temple Road, Kandy', 'General', '2023-01-01', '2025-01-01', 'Active'),
-('Tharushi', 'Fernando', 'tharushi.fernando@yahoo.com', '0719876543', 'No. 55, Galle Road, Colombo 06', 'Student', '2023-06-10', '2024-06-10', 'Active'),
-('Dineth', 'Perera', 'dineth.perera@outlook.com', '0756543210', 'No. 78, Lake View, Kurunegala', 'Premium', '2022-05-12', '2025-05-12', 'Active'),
-('Amali', 'Ranasinghe', 'amali.ranasinghe@gmail.com', '0761122334', 'No. 14, Main Street, Matara', 'General', '2021-11-05', '2023-11-05', 'Expired'),
-('Chamika', 'Wijesinghe', 'chamika.wijesinghe@gmail.com', '0772233445', 'No. 10, Hill Street, Nuwara Eliya', 'Student', '2023-03-22', '2024-03-22', 'Active');
+('Ruwan', 'Silva', 'ruwan.silva@gmail.com', '0771234567', 'No. 23, Temple Road, Kandy', 'General', '2023-01-01', '2027-01-01', 'Active'),
+('Tharushi', 'Fernando', 'tharushi.fernando@yahoo.com', '0719876543', 'No. 55, Galle Road, Colombo 06', 'Student', '2023-06-10', '2027-06-10', 'Active'),
+('Dineth', 'Perera', 'dineth.perera@outlook.com', '0756543210', 'No. 78, Lake View, Kurunegala', 'Premium', '2022-05-12', '2027-05-12', 'Active'),
+('Amali', 'Ranasinghe', 'amali.ranasinghe@gmail.com', '0761122334', 'No. 14, Main Street, Matara', 'General', '2021-11-05', '2027-11-05', 'Active'),
+('Chamika', 'Wijesinghe', 'chamika.wijesinghe@gmail.com', '0772233445', 'No. 10, Hill Street, Nuwara Eliya', 'Student', '2023-03-22', '2027-03-22', 'Active');
 
 -- Insert Transactions
 INSERT INTO Transactions (book_id, member_id, staff_id, issue_date, due_date, return_date, status)
